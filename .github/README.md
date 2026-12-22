@@ -7,7 +7,7 @@ Este repositório contém os artefatos técnicos, métricas e análises produzid
 ## Documentação Oficial (GitPages)
 Toda a documentação do processo de avaliação empírica, incluindo os Objetivos de Medição (GQM), o Plano de Avaliação e a Análise de Resultados, está publicada na nossa GitPage:
 
-**[https://fcte-qualidade-de-software-1.github.io/2026-1_T01_KAY_MCNULTY/]**
+**[https://luizfaria1989.github.io/2026-1_T01_KAY_MCNULTY/]**
 
 ## Stack Tecnológica do Projeto Avaliado
 O AcheiUnB é uma aplicação Single Page (SPA) que utiliza processamento assíncrono e arquitetura conteinerizada.

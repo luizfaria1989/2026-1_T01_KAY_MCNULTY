@@ -27,7 +27,7 @@ Esta seção disponibiliza os **dados brutos e consolidados** coletados durante 
 | Issues CRITICAL                | **8**           |
 | Issues MAJOR                   | Maioria restante |
 
-**Arquivo:** [`sonar_issues_fase1.json`](https://github.com/FCTE-Qualidade-de-Software-1/2026-1_T01_KAY-McNULTY/blob/main/docs/fases/fase1/dados-brutos/sonar_issues_fase1.json)
+**Arquivo:** [`sonar_issues_fase1.json`](https://github.com/luizfaria1989/2026-1_T01_KAY_MCNULTY/blob/main/docs/fases/fase1/dados-brutos/sonar_issues_fase1.json)
 
 ---
 
@@ -65,7 +65,7 @@ Esta seção disponibiliza os **dados brutos e consolidados** coletados durante 
 - Permissions Policy Header Not Set (5 instâncias)
 - X-Content-Type-Options Header Missing (sistêmico)
 
-**Arquivo:** [`zap_report_fase1.html`](https://github.com/FCTE-Qualidade-de-Software-1/2026-1_T01_KAY-McNULTY/blob/main/docs/fases/fase1/dados-brutos/zap_report_fase1.html)
+**Arquivo:** [`zap_report_fase1.html`](https://github.com/luizfaria1989/2026-1_T01_KAY_MCNULTY/blob/main/docs/fases/fase1/dados-brutos/zap_report_fase1.html)
 
 ---
 
